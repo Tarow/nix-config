@@ -38,6 +38,7 @@ in {
 
         git.enable = true;
         claude-code.enable = true;
+        podman.enable = true;
 
         opencode = {
           enable = true;
