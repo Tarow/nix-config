@@ -14,20 +14,17 @@ in {
       enableDefaultConfig = false;
       settings = rec {
         homeserver = {
-          host = "ntasler ntasler.de";
-          hostname = "ntasler.de";
-          user = "niklas";
+          HostName = "ntasler.de";
+          User = "niklas";
         };
-        homeserver-ai = homeserver // {user = "ai";};
+        homeserver-ai = homeserver // {User = "ai";};
         jkammering = {
-          host = "jkammering jkammering.de";
-          hostname = "jkammering.de";
-          user = "jonvus";
+          HostName = "jkammering.de";
+          User = "jonvus";
         };
         relsat = {
-          host = "relsat relsat.de";
-          hostname = "relsat.de";
-          user = "niklas";
+          HostName = "relsat.de";
+          User = "niklas";
         };
       };
     };

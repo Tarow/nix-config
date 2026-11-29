@@ -10,12 +10,12 @@ in {
   };
 
   config = lib.mkIf cfg.enable {
-    users.users.${config.tarow.facts.username}.extraGroups = ["docker"];
+    #users.users.${config.tarow.facts.username}.extraGroups = ["docker"];
     virtualisation.docker = {
-      enable = true;
+      enable = false;
       rootless = {
-        enable = false;
-        setSocketVariable = false;
+        enable = true;
+        setSocketVariable = true;
       };
     };
   };
