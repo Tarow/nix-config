@@ -72,6 +72,7 @@
     pinta
     glow
     spotify
+    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop
   ];
 
   wayland.windowManager.hyprland.settings = {

@@ -49,6 +49,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    llm-agents = {
+      url = "github:numtide/llm-agents.nix";
+    };
+
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
     };

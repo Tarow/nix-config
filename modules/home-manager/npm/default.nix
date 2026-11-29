@@ -16,7 +16,7 @@ in {
   };
 
   config = lib.mkIf cfg.enable {
-    home.packages = [pkgs.nodejs_22];
+    home.packages = [pkgs.nodejs_26];
 
     programs.vscode.profiles.default = {
       extensions = with pkgs.vscode-marketplace;

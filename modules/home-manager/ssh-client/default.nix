@@ -12,12 +12,13 @@ in {
     programs.ssh = {
       enable = true;
       enableDefaultConfig = false;
-      settings = {
+      settings = rec {
         homeserver = {
           host = "ntasler ntasler.de";
           hostname = "ntasler.de";
           user = "niklas";
         };
+        homeserver-ai = homeserver // {user = "ai";};
         jkammering = {
           host = "jkammering jkammering.de";
           hostname = "jkammering.de";
