@@ -111,7 +111,7 @@
       karakeep.enable = true;
       #kimai.enable = true;
 
-      #kitchenowl.enable = true;
+      kitchenowl.enable = true;
       lldap.enable = true;
       #komga.enable = true;
       #mazanoke.enable = true;
