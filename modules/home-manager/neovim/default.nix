@@ -10,7 +10,7 @@ in {
     enable = lib.mkEnableOption "Neovim";
   };
 
-  imports = [inputs.nvf.homeManagerModules.default];
+  imports = [inputs.nvf.homeModules.default];
 
   config = lib.mkIf cfg.enable {
     home.shellAliases = {

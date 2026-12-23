@@ -6,8 +6,11 @@
   ...
 }: let
   cfg = config.tarow.opencode;
-  opencodePkg = inputs.openchamber.packages.${pkgs.stdenv.hostPlatform.system}.opencode-cli;
-  openchamberPkg = inputs.openchamber.packages.${pkgs.stdenv.hostPlatform.system}.openchamber;
+  #opencodePkg = inputs.openchamber.packages.${pkgs.stdenv.hostPlatform.system}.opencode-cli;
+  #openchamberPkg = inputs.openchamber.packages.${pkgs.stdenv.hostPlatform.system}.openchamber;
+
+  opencodePkg = inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.opencode;
+  openchamberPkg = inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.openchamber;
 in {
   options.tarow.opencode = {
     enable = lib.mkEnableOption "OpenCode";
@@ -22,6 +25,11 @@ in {
         type = lib.types.port;
         default = 3000;
         description = "Port the OpenChamber web server listens on";
+      };
+      password = lib.mkOption {
+        type = lib.types.str;
+        default = "openchamber";
+        description = "UI password for OpenChamber";
       };
     };
   };
@@ -135,6 +143,7 @@ in {
             #"OPENCODE_HOST=http://localhost:4096"
             #"OPENCODE_SKIP_START=true"
             "OPENCHAMBER_ALLOW_UNAUTHENTICATED_LAN=true"
+            "OPENCHAMBER_UI_PASSWORD=${cfg.openchamber.password}"
             "OPENCODE_BINARY=${opencodePkg}/bin/opencode"
             #"OPENCODE_BINARY=${config.home.homeDirectory}/.opencode/bin/opencode2"
             "PATH=${
