@@ -27,6 +27,7 @@
 ## Safety & Boundaries
 
 - **Never commit automatically.** Do not run `git commit`, `git push`, or amend commits unless explicitly asked.
+- Commit messages: a single conventional commit title only, without a body or trailers
 - Never modify secrets, credentials, or `.env` files.
 - Do not modify generated files unless explicitly instructed.
 
