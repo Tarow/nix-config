@@ -37,6 +37,7 @@
     facts.ip4Address = "10.1.1.99";
     sops.extraSopsFiles = [../../secrets/homeserver/secrets.yaml];
     opencode.expose = true;
+    t3code.expose = true;
   };
 
   nps = {

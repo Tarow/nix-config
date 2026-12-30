@@ -72,11 +72,6 @@ in {
 
       home.packages = [pkgs.unstable.herdr pkgs.unstable.herdr-core];
 
-      programs.t3code = {
-        enable = true;
-        package = pkgs.unstable.t3code;
-      };
-
       tarow = {
         facts = {
           username = lib.mkForce user;
@@ -87,6 +82,7 @@ in {
         git.enable = true;
         claude-code.enable = true;
         podman.enable = true;
+        t3code.enable = true;
 
         opencode = {
           enable = true;
