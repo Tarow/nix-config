@@ -5,6 +5,7 @@
   ...
 }: {
   imports = [
+    ./quadlet-stacks.nix
     {
       tarow = lib.tarow.enableModules [
         "aichat"
