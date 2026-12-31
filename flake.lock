@@ -495,6 +495,30 @@
         "type": "github"
       }
     },
+    "nix-quadlet-stacks": {
+      "inputs": {
+        "home-manager": [
+          "home-manager"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "quadlet-nix": "quadlet-nix"
+      },
+      "locked": {
+        "lastModified": 1798725908,
+        "narHash": "sha256-udn6QuoaYnMfAXjfcQ+2Ky2wbymzyVZZ9uUjGMhYx6A=",
+        "owner": "silentnyte",
+        "repo": "nix-quadlet-stacks",
+        "rev": "535c68495f03a2d36a2d61c986f40a38c1c9d1cb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "silentnyte",
+        "repo": "nix-quadlet-stacks",
+        "type": "github"
+      }
+    },
     "nix-vscode-extensions": {
       "inputs": {
         "nixpkgs": [
@@ -751,6 +775,21 @@
         "type": "github"
       }
     },
+    "quadlet-nix": {
+      "locked": {
+        "lastModified": 1796575557,
+        "narHash": "sha256-f/TfjgSAk5hwm/vLku7p2yYzXLBvrc8o3WuEcasPr60=",
+        "owner": "SEIAROTg",
+        "repo": "quadlet-nix",
+        "rev": "b1ab23cc9daa0e293318516fc7b85a226e2dc1e7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SEIAROTg",
+        "repo": "quadlet-nix",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "cmdmark": "cmdmark",
@@ -759,6 +798,7 @@
         "llm-agents": "llm-agents",
         "nix-index-database": "nix-index-database",
         "nix-podman-stacks": "nix-podman-stacks",
+        "nix-quadlet-stacks": "nix-quadlet-stacks",
         "nix-vscode-extensions": "nix-vscode-extensions",
         "nixos-hardware": "nixos-hardware",
         "nixos-wsl": "nixos-wsl",
