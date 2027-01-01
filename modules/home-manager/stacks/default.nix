@@ -398,6 +398,10 @@ in {
             detect.enabled = true;
             objects.track = ["bird"];
           };
+          classification.bird = {
+            enabled = true;
+            threshold = 0.8;
+          };
 
           record = {
             enabled = true;
